@@ -1,0 +1,12 @@
+.data/
+.docker/
+.bin/
+.logs/
+.npm-cache/
+.go-cache/
+node_modules/
+dist/
+coverage/
+.env
+*.log
+*.tsbuildinfo
